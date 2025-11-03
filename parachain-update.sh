@@ -34,7 +34,7 @@ TMP=$(mktemp -d)
 curl -L "$URL" -o "$TMP/$BIN_NAME"
 
 # Install to correct location
-sudo install -m 0755 "$TMP/$BIN_NAME" /usr/local/bin/$BIN_NAME
+sudo install -m 0755 "$TMP/$BIN_NAME" /usr/bin/$BIN_NAME
 
 # Cleanup
 rm -rf "$TMP"
